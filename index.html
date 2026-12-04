@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Портфоліо продуктового менеджера: маленькі додатки, розписані як продакт-кейси.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Caveat:wght@500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* VOICE calm, elegant, personal: after Z's Sage / Sand / Ocean / Plum reference
    IDEA the page is four textured colour bands, each a chapter with a spaced serif title and a short rule
@@ -114,6 +114,37 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
 .pp-card span{font-size:12px;color:#6a7476}
 .brand{text-transform:none!important;letter-spacing:.06em!important}
 @media(max-width:760px){.try{grid-template-columns:minmax(0,1fr)}.pp{width:min(300px,100%)}}
+.anno{position:relative}
+.hn{position:absolute;z-index:2;font:500 23px/1.05 Caveat,"Marck Script",cursive;white-space:nowrap;pointer-events:none}
+.hn .arr{position:absolute;width:62px;height:40px}
+.anno svg path{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.anno .spk{position:absolute;width:20px;height:20px}
+.anno .spk path{fill:currentColor;stroke:none}
+.anno .rays{position:absolute;width:34px;height:26px}
+.a-ssb{padding:70px 0 80px}
+.a-ssb .n1{top:4px;left:50%;transform:translate(-30%,0) rotate(-4deg)}
+.a-ssb .n1 .arr{left:-4px;top:26px;transform:rotate(100deg) scaleX(-1)}
+.a-ssb .n2{top:42%;left:-54px;transform:rotate(-6deg)}
+.a-ssb .n2 .arr{right:-58px;top:40px;transform:rotate(12deg)}
+.a-ssb .n3{bottom:6px;right:-18px;transform:rotate(-3deg)}
+.a-ssb .n3 .arr{left:-52px;top:-34px;transform:rotate(-150deg)}
+.a-ssb .rays{top:44px;left:calc(50% - 150px)}
+.a-ssb .spk{top:26%;right:-6px}
+.a-pp{padding:64px 0 70px}
+.a-pp .n1{top:0;right:-20px;transform:rotate(5deg)}
+.a-pp .n1 .arr{left:-60px;top:30px;transform:rotate(160deg) scaleY(-1)}
+.a-pp .n2{top:40%;left:-150px;transform:rotate(-5deg)}
+.a-pp .n2 .arr{right:-60px;top:44px;transform:rotate(16deg)}
+.a-pp .n3{bottom:0;left:-120px;transform:rotate(-3deg)}
+.a-pp .n3 .arr{right:-62px;top:-30px;transform:rotate(-20deg)}
+.a-pp .spk{top:30px;left:-14px}
+.a-ph .n1{right:-8px;bottom:-46px;transform:rotate(-5deg);font-size:28px}
+.a-ph .n1 .arr{left:-64px;top:-34px;transform:rotate(-140deg)}
+.a-ph .spk{top:-12px;right:-12px}
+.a-ph{margin-bottom:40px}
+.ocean .hn,.plum .hn,.ocean .anno svg,.plum .anno svg{color:#f6efe4}
+@media(max-width:1000px){.a-pp .n2,.a-pp .n3{left:-20px}.a-pp .n2 .arr,.a-pp .n3 .arr{display:none}.a-pp .n2{top:auto;bottom:-6px;left:4px}.a-pp .n3{display:none}}
+@media(max-width:760px){.a-ssb .n2{left:0;top:auto;bottom:6px}.a-ssb .n2 .arr,.a-ssb .n3{display:none}.a-pp .n1{right:0}.a-ph .n1{right:8px}.hn{font-size:21px}}
 </style>
 </head>
 <body>
@@ -145,7 +176,7 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
         <div><h3>Як міряю</h3><p>Головне питання: чи вийшов у людини перший пост за перші 7 днів. Друге: чи повернулась вона на другий тиждень. Тексти постів при цьому ніхто не бачить, рахуються лише дії.</p></div>
         <div><h3>Що далі</h3><p>Додати AI, який пропонує ідеї саме під теми людини. Перевірю, чи так більше людей дійде до першого посту.</p></div>
       </div>
-      <div class="phone" aria-label="Екран застосунку"><div class="bar"><span>9:41</span><span>●●●</span></div><div class="scr"><div class="cov">Сама собі бос</div><div class="tabs"><b>тиждень</b><span>ідеї</span><span>натхнення</span></div><div class="meta">цей тиждень: 1 з 2 постів</div><div class="day"><i>пн</i><span><em style="background:#d6336c"></em>Чому я веду цей блог</span></div><div class="day"><i>ср</i><span><em style="background:#9b7fd4"></em>5 речей про карʼєру</span></div><div class="day"><i>пт</i><span style="color:#8d7486">+ записати</span></div><div class="chk">✓ Чому я веду цей блог</div></div></div>
+      <div class="anno a-ssb"><span class="hn n1">ідея → день → пост<svg class="arr" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 44 C 18 40, 22 12, 44 14 S 70 26, 74 8"/><path d="M66 10 L74 8 L74 17"/></svg></span><span class="hn n2">підкаже тему,<br>коли порожньо<svg class="arr" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 44 C 18 40, 22 12, 44 14 S 70 26, 74 8"/><path d="M66 10 L74 8 L74 17"/></svg></span><span class="hn n3">ціль на тиждень,<br>а не щодня ♡<svg class="arr" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 44 C 18 40, 22 12, 44 14 S 70 26, 74 8"/><path d="M66 10 L74 8 L74 17"/></svg></span><svg class="rays" viewBox="0 0 40 30" aria-hidden="true"><path d="M6 26 L2 16 M18 22 L18 6 M30 26 L36 14"/></svg><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C12 9,15 12,22 12 C15 12,12 15,12 22 C12 15,9 12,2 12 C9 12,12 9,12 2Z"/></svg><div class="phone" aria-label="Екран застосунку"><div class="bar"><span>9:41</span><span>●●●</span></div><div class="scr"><div class="cov">Сама собі бос</div><div class="tabs"><b>тиждень</b><span>ідеї</span><span>натхнення</span></div><div class="meta">цей тиждень: 1 з 2 постів</div><div class="day"><i>пн</i><span><em style="background:#d6336c"></em>Чому я веду цей блог</span></div><div class="day"><i>ср</i><span><em style="background:#9b7fd4"></em>5 речей про карʼєру</span></div><div class="day"><i>пт</i><span style="color:#8d7486">+ записати</span></div><div class="chk">✓ Чому я веду цей блог</div></div></div></div>
     </div>
   </div>
 </section>
@@ -175,11 +206,11 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
         <p class="try-h">Чотири кроки за хвилину</p>
         <p>Це скорочена версія прототипу. Обери, про що тебе найчастіше просять, подивись ідеї поза бульбашкою, чесно назви, що може зупинити, і візьми одну пробу на тиждень.</p>
       </div>
-      <div class="pp" aria-label="Інтерактивний прототип Проби">
+      <div class="anno a-pp"><span class="hn n1">клацни,<br>він живий ✦<svg class="arr" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 44 C 18 40, 22 12, 44 14 S 70 26, 74 8"/><path d="M66 10 L74 8 L74 17"/></svg></span><span class="hn n2">3 ідеї поза<br>бульбашкою<svg class="arr" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 44 C 18 40, 22 12, 44 14 S 70 26, 74 8"/><path d="M66 10 L74 8 L74 17"/></svg></span><span class="hn n3">чесно про страх ♡<svg class="arr" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 44 C 18 40, 22 12, 44 14 S 70 26, 74 8"/><path d="M66 10 L74 8 L74 17"/></svg></span><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C12 9,15 12,22 12 C15 12,12 15,12 22 C12 15,9 12,2 12 C9 12,12 9,12 2Z"/></svg><div class="pp" aria-label="Інтерактивний прототип Проби">
         <div class="pp-bar"><span>9:41</span><span>●●●</span></div>
         <div class="pp-prog" id="ppProg"><i></i><i></i><i></i><i></i></div>
         <div class="pp-scr" id="ppScr"></div>
-      </div>
+      </div></div>
     </div>
 <script>
 {
@@ -223,7 +254,7 @@ draw();
       <div class="rule"></div>
     </div>
     <div class="about">
-      <div class="portrait"><img src="photo.jpg?v=2" alt="Зоряна в мʼятному костюмі на білому дивані"></div>
+      <div class="anno a-ph"><div class="portrait"><img src="photo.jpg?v=2" alt="Зоряна в мʼятному костюмі на білому дивані"></div><span class="hn n1">це я ♡<svg class="arr" viewBox="0 0 80 50" aria-hidden="true"><path d="M4 44 C 18 40, 22 12, 44 14 S 70 26, 74 8"/><path d="M66 10 L74 8 L74 17"/></svg></span><svg class="spk" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C12 9,15 12,22 12 C15 12,12 15,12 22 C12 15,9 12,2 12 C9 12,12 9,12 2Z"/></svg></div>
       <div>
         <p class="lede">Не чекаю ідеального плану.</p>
         <p>Я продуктовий менеджер. Замість цього беру проблему, роблю маленький додаток і дивлюся, як люди ним користуються. Так ідею можна спробувати руками, а не лише обговорювати.</p>
