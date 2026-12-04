@@ -16,7 +16,7 @@
    LAYOUT centred chapter heads; inside, two columns on a laptop, one on a phone */
 :root{color-scheme:light;--sage:#5d604a;--sand:#cbb69c;--ocean:#4e6a70;--plum:#5b2b2e;--light:#efe7dc;--dark:#3d3127}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--sage);color:var(--light);font:19px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--plum);color:var(--light);font:19px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img{max-width:100%;display:block}
 .band{position:relative;isolation:isolate;padding-block:clamp(64px,10vw,128px);padding-left:max(6vw,16px,env(safe-area-inset-left,0px));padding-right:max(6vw,16px,env(safe-area-inset-right,0px))}
 .band::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 90% at 85% 0%,rgba(255,255,255,.10),transparent 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.55}
@@ -77,6 +77,7 @@ footer{margin-top:clamp(64px,8vw,104px);text-align:center;font-size:13px;letter-
 .label,.head p.label,.idea dt{font:500 16px/1.4 "EB Garamond",Georgia,serif!important;font-variant:all-small-caps;text-transform:none;letter-spacing:.2em!important}
 .drop::first-letter{float:left;font:500 3.6em/.78 "Cormorant Garamond",Georgia,serif;padding:.08em .1em 0 0}
 .sand .drop::first-letter{color:var(--plum)}
+.sand .next,.sand .try{border-top-color:rgba(61,49,39,.25)}
 .steps h3,.idea dt{font-variant:all-small-caps}
 .toc{display:block;max-width:26rem;margin:40px auto 0;text-align:left;font-size:18px}
 .toc-t{text-align:center;font:italic 400 22px/1.3 "Cormorant Garamond",Georgia,serif!important;opacity:.9;margin-bottom:10px!important}
@@ -142,13 +143,40 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
 .a-ph .n1 .arr{left:-64px;top:-34px;transform:rotate(-140deg)}
 .a-ph .spk{top:-12px;right:-12px}
 .a-ph{margin-bottom:40px}
-.ocean .hn,.plum .hn,.ocean .anno svg,.plum .anno svg{color:#f6efe4}
+.ocean .hn,.plum .hn,.sage .hn,.ocean .anno svg,.plum .anno svg,.sage .anno svg{color:#f6efe4}
 @media(max-width:1000px){.a-pp .n2,.a-pp .n3{left:-20px}.a-pp .n2 .arr,.a-pp .n3 .arr{display:none}.a-pp .n2{top:auto;bottom:-6px;left:4px}.a-pp .n3{display:none}}
 @media(max-width:760px){.a-ssb .n2{left:0;top:auto;bottom:6px}.a-ssb .n2 .arr,.a-ssb .n3{display:none}.a-pp .n1{right:0}.a-ph .n1{right:8px}.hn{font-size:21px}}
+.laptop{max-width:780px;margin:clamp(48px,7vw,88px) auto 0;position:relative}
+.laptop::after{content:"";position:absolute;left:4%;right:4%;bottom:34px;height:40px;background:radial-gradient(closest-side,rgba(0,0,0,.35),transparent);filter:blur(8px);z-index:-1}
+.lid{background:#1c1a19;border-radius:18px 18px 4px 4px;padding:2.4% 2.4% 2%;position:relative;box-shadow:inset 0 0 0 1px #3a3633}
+.cam{position:absolute;top:.9%;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#3a3633}
+.screen{aspect-ratio:16/10;background:#fffaf8;color:#3a2238;container-type:inline-size;overflow:hidden;font-family:system-ui,sans-serif;display:flex;flex-direction:column}
+.base{height:16px;margin:0 -6%;background:linear-gradient(#d9d4cd,#a39d95);border-radius:2px 2px 16px 16px;position:relative}
+.base::before{content:"";position:absolute;left:50%;top:0;width:16%;margin-left:-8%;height:6px;background:#b8b2aa;border-radius:0 0 8px 8px}
+.laptop figcaption{text-align:center;margin-top:22px;font:italic 400 19px/1.4 "Cormorant Garamond",Georgia,serif;opacity:.85}
+.ui-top{display:flex;align-items:center;gap:2.4cqw;padding:2cqw 3cqw;background:#b8326a;color:#fff;font-size:1.7cqw}
+.ui-top b{font-size:2.2cqw;margin-right:2cqw}
+.ui-top span{opacity:.8}
+.ui-top span:first-of-type{opacity:1;text-decoration:underline;text-underline-offset:.5cqw}
+.ui-top i{margin-left:auto;font-style:normal;opacity:.85}
+.ui-body{flex:1;display:grid;grid-template-columns:3fr 1fr;gap:2cqw;padding:2.4cqw 3cqw}
+.ui-week{display:grid;grid-template-columns:repeat(7,1fr);gap:1cqw}
+.ui-week div{border-top:.25cqw solid #ead8e1;padding-top:1cqw;font-size:1.4cqw;line-height:1.3}
+.ui-week em{display:block;font-style:normal;color:#8d7486;margin-bottom:1cqw}
+.ui-week p{margin:0;padding:1cqw;border-radius:1cqw;background:#fdeaf1;border-left:.5cqw solid #d6336c}
+.ui-week p.c2{background:#f1ebfb;border-color:#9b7fd4}
+.ui-week p.c3{background:#fdf0e8;border-color:#f08a5d}
+.ui-week p.c4{background:#e8f5f1;border-color:#2f9a83}
+.ui-week span{color:#8d7486}
+.ui-side{background:#fdf3f6;border-radius:1.4cqw;padding:1.8cqw;font-size:1.4cqw;line-height:1.35}
+.ui-side p{margin:0 0 1cqw}
+.ui-h{font-weight:600;color:#b8326a}
+.ui-side .ok{color:#2f9a83}
+.ui-side .q{font-style:italic}
 </style>
 </head>
 <body>
-<header class="band sage hero">
+<header class="band plum hero">
   <nav><span>Зоряна Стефанишин</span><span class="links"><a href="#project">Проєкт</a><a href="#ideas">Ідеї</a><a href="#about">Про мене</a></span></nav>
   <div class="head">
     <p class="label">Портфоліо продакт-менеджера</p>
@@ -159,7 +187,7 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
   </div>
 </header>
 
-<section class="band sand" id="project">
+<section class="band ocean" id="project">
   <div class="wrap">
     <div class="head">
       <p class="label">Розділ I · запущено</p>
@@ -168,6 +196,25 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
       <p>Планер для блогу, з яким ідеї нарешті стають постами.</p>
       <a class="cta" href="https://zoristefanyshyn.github.io/sama-sobi-bos/">Відкрити застосунок</a>
     </div>
+    <figure class="laptop" aria-label="Сама собі бос на екрані ноутбука">
+      <div class="lid"><div class="cam"></div><div class="screen">
+        <div class="ui-top"><b>Сама собі бос</b><span>тиждень</span><span>ідеї</span><span>натхнення</span><i>цей тиждень: 1 з 2 постів</i></div>
+        <div class="ui-body">
+          <div class="ui-week">
+            <div><em>пн</em><p class="c1">Чому я веду цей блог</p></div>
+            <div><em>вт</em></div>
+            <div><em>ср</em><p class="c2">5 речей про карʼєру</p></div>
+            <div><em>чт</em><p class="c3">Питання від вас</p></div>
+            <div><em>пт</em><span>+ записати</span></div>
+            <div><em>сб</em></div>
+            <div><em>нд</em><p class="c4">Помилка, яка мене навчила</p></div>
+          </div>
+          <div class="ui-side"><p class="ui-h">Чекліст тижня</p><p class="ok">✓ Чому я веду цей блог</p><p>○ 5 речей про карʼєру</p><p class="ui-h" style="margin-top:8%">Питання дня</p><p class="q">Що ти зрозуміла цього тижня, але ще нікому не сказала?</p></div>
+        </div>
+      </div></div>
+      <div class="base"></div>
+      <figcaption>Тиждень у планері: ідеї розкладені по днях</figcaption>
+    </figure>
     <div class="case">
       <div class="steps">
         <div><h3>Проблема</h3><p class="drop">Ідей для блогу повно, а постів немає. Думки губляться в нотатках, і щоразу те саме питання: про що писати сьогодні і з чого почати?</p></div>
@@ -181,7 +228,7 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
   </div>
 </section>
 
-<section class="band ocean" id="ideas">
+<section class="band sand" id="ideas">
   <div class="wrap">
     <div class="head">
       <p class="label">Розділ II · маленькі ідеї</p>
@@ -246,7 +293,7 @@ draw();
   </div>
 </section>
 
-<section class="band plum" id="about">
+<section class="band sage" id="about">
   <div class="wrap">
     <div class="head">
       <p class="label">Розділ III · про мене</p>
