@@ -90,6 +90,30 @@ footer p{margin:0 0 4px}
 .fleuron{font-size:22px;margin-bottom:12px!important}
 nav,.cta{font-family:Manrope,system-ui,sans-serif}
 .toc{font-family:"EB Garamond",Georgia,serif;letter-spacing:0;justify-content:initial}
+.try{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,6vw,88px);align-items:center;margin-top:clamp(56px,8vw,96px);padding-top:clamp(40px,6vw,64px);border-top:1px solid rgba(239,231,220,.3)}
+.try-h{font:italic 500 clamp(26px,2.8vw,34px)/1.25 "Cormorant Garamond",Georgia,serif;margin:10px 0 14px}
+.try-text p:last-child{opacity:.9}
+.pp{width:300px;height:600px;border-radius:38px;border:9px solid #1f2a2d;background:#fbf8f3;color:#22292b;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.3);font:15px/1.45 Manrope,system-ui,sans-serif;margin:0 auto}
+.pp-bar{height:26px;display:flex;justify-content:space-between;padding:6px 20px 0;font-size:12px;font-weight:600}
+.pp-prog{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:8px 18px 0}
+.pp-prog i{height:3px;border-radius:2px;background:#d9d6cf}
+.pp-prog i.on{background:var(--ocean)}
+.pp-scr{flex:1;display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;overflow-y:auto}
+.pp-k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6a7476;margin:0}
+.pp-t{font:500 24px/1.2 "Cormorant Garamond",Georgia,serif;margin:0 0 4px}
+.pp-p{font-size:14px;color:#4a5355;margin:0}
+.pp-opt{text-align:left;font:14px/1.35 Manrope,system-ui,sans-serif;padding:11px 13px;border-radius:12px;border:1px solid #d9d6cf;background:#fff;color:#22292b;cursor:pointer;min-height:44px}
+.pp-opt.on{background:var(--ocean);border-color:var(--ocean);color:#fff}
+.pp-go{margin-top:auto;font:600 15px Manrope,system-ui,sans-serif;padding:13px;border-radius:14px;border:0;background:#22292b;color:#fff;cursor:pointer;min-height:48px}
+.pp-go:disabled{background:#cfcac1;cursor:default}
+.pp-opt:focus-visible,.pp-go:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.pp-re{font:italic 500 17px/1.35 "Cormorant Garamond",Georgia,serif;color:var(--ocean);margin:4px 0 0}
+.pp-card{border:1px solid #d9d6cf;border-radius:14px;padding:14px;background:#fff}
+.pp-card b{font-size:15px}
+.pp-card p{font-size:14px;margin:6px 0 10px;color:#4a5355}
+.pp-card span{font-size:12px;color:#6a7476}
+.brand{text-transform:none!important;letter-spacing:.06em!important}
+@media(max-width:760px){.try{grid-template-columns:minmax(0,1fr)}.pp{width:min(300px,100%)}}
 </style>
 </head>
 <body>
@@ -100,7 +124,7 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
     <h1>Маленькі додатки, зроблені як продукти</h1>
     <div class="rule"></div>
     <p>Я помічаю, де людям незручно, і роблю маленький додаток, щоб це виправити. Кожен проєкт тут: реальна проблема, просте рішення і чесний висновок.</p>
-    <nav class="toc" aria-label="Зміст"><p class="toc-t">Зміст</p><ol><li><a href="#project"><span>I. Сама собі бос</span><i></i><span>запущено</span></a></li><li><a href="#ideas"><span>II. Проба</span><i></i><span>прототип</span></a></li><li><a href="#about"><span>III. Про мене</span><i></i><span>Зоряна</span></a></li></ol></nav>
+    <nav class="toc" aria-label="Зміст"><p class="toc-t">Зміст</p><ol><li><a href="#project"><span>I. Сама собі бос</span><i></i><span>запущено</span></a></li><li><a href="#ideas"><span>II. .proba</span><i></i><span>прототип</span></a></li><li><a href="#about"><span>III. Про мене</span><i></i><span>Зоряна</span></a></li></ol></nav>
   </div>
 </header>
 
@@ -130,7 +154,7 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
   <div class="wrap">
     <div class="head">
       <p class="label">Розділ II · маленькі ідеї</p>
-      <h2 style="margin-top:14px">Проба</h2>
+      <h2 class="brand" style="margin-top:14px">.proba</h2>
       <div class="rule"></div>
       <p>Прототип готовий. Зараз говорю з першими людьми.</p>
     </div>
@@ -145,6 +169,48 @@ nav,.cta{font-family:Manrope,system-ui,sans-serif}
         <div><dt>Що вже є</dt><dd>Прототип, який можна поклацати. Окрема версія для компаній, де HR бачить анонімну картину по команді. І пітч-дек.</dd></div>
       </dl>
     </div>
+    <div class="try">
+      <div class="try-text">
+        <p class="label">Спробуй сама</p>
+        <p class="try-h">Чотири кроки за хвилину</p>
+        <p>Це скорочена версія прототипу. Обери, про що тебе найчастіше просять, подивись ідеї поза бульбашкою, чесно назви, що може зупинити, і візьми одну пробу на тиждень.</p>
+      </div>
+      <div class="pp" aria-label="Інтерактивний прототип Проби">
+        <div class="pp-bar"><span>9:41</span><span>●●●</span></div>
+        <div class="pp-prog" id="ppProg"><i></i><i></i><i></i><i></i></div>
+        <div class="pp-scr" id="ppScr"></div>
+      </div>
+    </div>
+<script>
+{
+const ARCH={a:{t:'Розбиратися й пояснювати',l:'Тобі кайф зрозуміти, як щось влаштовано, і перекласти це людською мовою.',i:[['Продакт-аналітик','Візьми відкритий датасет на data.gov.ua і знайди в ньому одне цікаве питання.'],['UX-дослідник','Поговори з двома людьми про один застосунок і запиши 3 інсайти.'],['Аналітик для малого бізнесу','Подивись на продажі знайомого бізнесу за місяць і принеси 3 спостереження.']]},
+o:{t:'Наводити лад',l:'Там, де інші бачать хаос, ти бачиш систему, яку можна зібрати.',i:[['Операційний менеджер стартапу','Опиши один процес, який бісить на роботі, і запропонуй, як спростити його вдвічі.'],['Комʼюніті-менеджер','Організуй одну зустріч на 5 людей на тему, яка тобі справді цікава.'],['Проєктний менеджер у ГО','Знайди ГО у своєму місті й запропонуй 2 години допомоги з організацією.']]},
+e:{t:'Чути людей',l:'Люди відкриваються тобі швидше, ніж іншим, і ти помічаєш те, що вони не кажуть.',i:[['Карʼєрний консультант для ветеранів','Поговори з одним ветераном про його перехід і запиши, що допомогло б найбільше.'],['People partner','Попроси HR у своїй компанії про 30-хвилинну розмову про їхню роботу.'],['Фасилітатор','Запропонуй провести наступну нараду у своїй команді.']]},
+c:{t:'Створювати з нуля',l:'Порожня сторінка тебе не лякає, вона тебе кличе.',i:[['UX-райтер','Перепиши 5 екранів улюбленого застосунку так, щоб було зрозуміліше.'],['Контент-дизайнер освітніх продуктів','Зроби одну карусель, яка пояснює складну тему за 6 слайдів.'],['Свій маленький продукт','Збери за вечір лендинг своєї ідеї і покажи його 5 людям.']]}};
+const Q=[['a','Розібратися, пояснити'],['o','Організувати, домовитися'],['e','Вислухати, підтримати'],['c','Придумати, оформити']];
+const BL=[['Не знаю, з чого почати','Тому крок лише на 2 години. Не план, а проба.'],['Боюся, що вийде посередньо','Перша спроба і має бути посередньою. Ти не обираєш професію, ти збираєш дані.'],['Не буде часу','2 години на тиждень: це менше, ніж один вечір серіалу.'],['А раптом це не моє','Тоді ти дізнаєшся це за тиждень, а не за рік. «Не моє» теж звужує пошук.']];
+let st={s:0,q:null,idea:null,bl:null};
+const scr=document.getElementById('ppScr'),prog=[...document.querySelectorAll('#ppProg i')];
+const opt=(on,txt,act)=>'<button class="pp-opt'+(on?' on':'')+'" data-a="'+act+'" aria-pressed="'+on+'">'+txt+'</button>';
+const btn=(txt,act,dis)=>'<button class="pp-go" data-a="'+act+'"'+(dis?' disabled':'')+'>'+txt+'</button>';
+function draw(){
+  const s=st.s;prog.forEach((el,n)=>el.className=(n<s&&s<=4)?'on':'');document.getElementById('ppProg').hidden=!(s>=1&&s<=4);
+  const A=ARCH[st.q||'a'];let h='';
+  if(s===0)h='<p class="pp-k">.proba</p><p class="pp-t">Загубитися не вирок. Це точка старту.</p><p class="pp-p">Усі ідеї досі приходили з одного кола: знайомі й Instagram. Давай подивимось ширше.</p>'+btn('Почати','go1');
+  if(s===1)h='<p class="pp-k">Крок 1 · сильні сторони</p><p class="pp-t">Про що тебе найчастіше просять люди?</p>'+Q.map(([k,t])=>opt(st.q===k,t,'q:'+k)).join('')+btn('Показати мої ідеї','go2',!st.q);
+  if(s===2)h='<p class="pp-k">Крок 2 · твоя сила: '+A.t.toLowerCase()+'</p><p class="pp-p">'+A.l+'</p><p class="pp-p"><b>Поза твоєю бульбашкою.</b> Обери одну на тиждень:</p>'+A.i.map((x,n)=>opt(st.idea===n,x[0],'i:'+n)).join('')+btn('Хочу спробувати це','go3',st.idea===null);
+  if(s===3){const b=st.bl!==null?BL[st.bl]:null;h='<p class="pp-k">Крок 3 · чесно</p><p class="pp-t">Що найімовірніше тебе зупинить?</p>'+BL.map((x,n)=>opt(st.bl===n,x[0],'b:'+n)).join('')+(b?'<p class="pp-re">'+b[1]+'</p>':'')+btn('Далі','go4',!b)}
+  if(s===4){const x=A.i[st.idea??0];h='<p class="pp-k">Крок 4 · перший крок</p><p class="pp-t">Твій експеримент на тиждень</p><div class="pp-card"><b>'+x[0]+'</b><p>'+x[1]+'</p><span>≈ 2 години · можна провалити</span></div>'+btn('Беру','go5')}
+  if(s===5)h='<p class="pp-t" style="margin-top:30%">Домовились.</p><p class="pp-p">Через 7 днів я спитаю одне: після цього кроку було більше енергії чи порожнечі?</p><p class="pp-p">Обидві відповіді: це дані, а не провал.</p>'+btn('Пройти ще раз','reset');
+  scr.innerHTML=h;
+}
+scr.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
+  if(a.startsWith('go'))st.s=+a.slice(2);else if(a==='reset')st={s:0,q:null,idea:null,bl:null};
+  else{const [k,v]=a.split(':');if(k==='q'){st.q=v;st.idea=null}if(k==='i')st.idea=+v;if(k==='b')st.bl=+v}
+  draw()});
+draw();
+}
+</script>
     <p class="next">Тут з'явиться наступна ідея</p>
   </div>
 </section>
